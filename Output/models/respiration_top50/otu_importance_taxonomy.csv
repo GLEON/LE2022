@@ -1,0 +1,51 @@
+seqID,perm_importance,phylum,class,order,Metabolism
+otu_21,1.0548788189591373e-4,Cyanobacteria,Cyanobacteriia,Synechococcales,Photoautotrophy
+otu_25,1.032738963997446e-4,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_44,7.320958606343609e-5,Actinobacteriota,Acidimicrobiia,Microtrichales,Chemoheterotrophy
+otu_28,6.808383966197251e-5,Bacteroidota,Bacteroidia,Flavobacteriales,Chemoheterotrophy
+otu_7,4.939950487103784e-5,Planctomycetota,Planctomycetes,Pirellulales,Chemoautotrophy
+otu_39,4.699484222514938e-5,Proteobacteria,Gammaproteobacteria,Burkholderiales,Chemoheterotrophy / Chemoautotrophy
+otu_29,4.138191352239384e-5,Bacteroidota,Bacteroidia,Flavobacteriales,Chemoheterotrophy
+otu_47,2.7812974657354994e-5,Bacteroidota,Bacteroidia,Flavobacteriales,Chemoheterotrophy
+otu_8,2.0106204222470003e-5,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_11,1.4914965272237568e-5,Bacteroidota,Bacteroidia,Sphingobacteriales,Chemoheterotrophy
+otu_59,1.3904328312503544e-5,Bacteroidota,Bacteroidia,Flavobacteriales,Chemoheterotrophy
+otu_5,1.3611362663503268e-5,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_26,1.3489275181836735e-5,Bacteroidota,Bacteroidia,Flavobacteriales,Chemoheterotrophy
+otu_27,1.3362742450467424e-5,Cyanobacteria,Cyanobacteriia,Cyanobacteriales,Photoautotrophy
+otu_41,1.2089739082281393e-5,Bacteroidota,Bacteroidia,Flavobacteriales,Chemoheterotrophy
+otu_58,1.1739590136358835e-5,Planctomycetota,Planctomycetes,Gemmatales,Chemoautotrophy
+otu_56,1.0631888724824678e-5,Proteobacteria,Gammaproteobacteria,Burkholderiales,Chemoheterotrophy / Chemoautotrophy
+otu_36,1.047332755159247e-5,Bacteroidota,Bacteroidia,Cytophagales,Chemoheterotrophy
+otu_53,1.0280324828378706e-5,Bacteroidota,Bacteroidia,Sphingobacteriales,Chemoheterotrophy
+otu_30,1.0270893037991336e-5,Proteobacteria,Gammaproteobacteria,Burkholderiales,Chemoheterotrophy / Chemoautotrophy
+otu_48,1.0100253063355602e-5,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_19,9.958122567898853e-6,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_13,9.526970222925035e-6,Proteobacteria,Gammaproteobacteria,Burkholderiales,Chemoheterotrophy / Chemoautotrophy
+otu_22,7.798008619221086e-6,Chloroflexi,SL56_marine_group,unclassified.SL56_marine_group,Unclassified
+otu_17,7.638947054441348e-6,Verrucomicrobiota,Verrucomicrobiae,Verrucomicrobiales,Unclassified
+otu_9,7.623665497694665e-6,Bacteroidota,Kapabacteria,Kapabacteriales,Chemoheterotrophy
+otu_54,7.376856304078361e-6,Bacteroidota,Bacteroidia,Cytophagales,Chemoheterotrophy
+otu_18,6.979002026045622e-6,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_45,6.79379106874034e-6,Verrucomicrobiota,Verrucomicrobiae,unclassified.Verrucomicrobiae,Unclassified
+otu_24,6.774855929663648e-6,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_34,6.220938374188023e-6,Actinobacteriota,Actinobacteria,Micrococcales,Chemoheterotrophy
+otu_6,5.7567908581046545e-6,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_32,5.267703410912094e-6,Cyanobacteria,Cyanobacteriia,Phormidesmiales,Photoautotrophy
+otu_23,5.222026184258155e-6,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_20,5.045930516605068e-6,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_16,4.8894154450482844e-6,Proteobacteria,Gammaproteobacteria,Burkholderiales,Chemoheterotrophy / Chemoautotrophy
+otu_15,4.729183829502714e-6,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_33,4.462896761898038e-6,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_43,4.448822625208404e-6,Cyanobacteria,Cyanobacteriia,Synechococcales,Photoautotrophy
+otu_4,4.345865130982896e-6,Cyanobacteria,Cyanobacteriia,Cyanobacteriales,Photoautotrophy
+otu_51,4.03273254584291e-6,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_37,3.252289621014537e-6,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_46,3.0101715788410923e-6,Bacteroidota,Bacteroidia,Sphingobacteriales,Chemoheterotrophy
+otu_12,2.880423623260464e-6,Cyanobacteria,Cyanobacteriia,Synechococcales,Photoautotrophy
+otu_14,2.8750886065165293e-6,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_38,2.7021126350530443e-6,Bacteroidota,Bacteroidia,Chitinophagales,Chemoheterotrophy
+otu_3,2.2267297516971317e-6,Proteobacteria,Alphaproteobacteria,SAR11_clade,Chemoheterotrophy
+otu_35,8.942746500149034e-7,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_2,3.3601813262085224e-7,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy
+otu_1,-1.9704284057597833e-7,Actinobacteriota,Actinobacteria,Frankiales,Chemoheterotrophy

@@ -1,0 +1,9 @@
+model,response,tuned,tuning_grid,parameters_from,n_tuning_combinations,mtry,min.node.size,sample.fraction,num.trees,n_training,n_test
+npp_all_otus,EpiNPP_mgC_L,FALSE,reused_top50,npp_top50,0,1,9,0.632,500,224,97
+npp_season_only,EpiNPP_mgC_L,TRUE,efficient,npp_season_only,9,1,3,0.55,500,224,97
+npp_top50,EpiNPP_mgC_L,TRUE,efficient,npp_top50,72,1,9,0.632,500,224,97
+npp_top50_season,EpiNPP_mgC_L,TRUE,efficient,npp_top50_season,72,51,9,0.55,500,224,97
+respiration_all_otus,EpiResp_mgC_L,FALSE,reused_top50,respiration_top50,0,36,9,0.55,500,227,98
+respiration_season_only,EpiResp_mgC_L,TRUE,efficient,respiration_season_only,9,1,3,0.55,500,227,98
+respiration_top50,EpiResp_mgC_L,TRUE,efficient,respiration_top50,72,36,9,0.55,500,227,98
+respiration_top50_season,EpiResp_mgC_L,TRUE,efficient,respiration_top50_season,72,44,9,0.8,500,227,98

@@ -1,0 +1,2 @@
+model,response,n_training,n_test,n_predictors,tuned,tuning_grid,parameters_from,n_tuning_combinations,mtry,min.node.size,sample.fraction,num.trees,test_RMSE,test_R2,OOB_prediction_error,OOB_RMSE,OOB_R2
+respiration_all_otus,EpiResp_mgC_L,227,98,30668,FALSE,reused_top50,respiration_top50,0,36,9,0.55,500,0.008833376415770582,0.8399758772056891,8.672389589273298e-5,0.009312566557761238,0.8303980122459825

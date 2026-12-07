@@ -1,0 +1,3 @@
+response,n_otus_top50,n_otus_all,identical_test_dates,top50_test_RMSE,all_otus_test_RMSE,top50_test_R2,all_otus_test_R2,all_otu_parameters_reused_from
+npp,50,30668,TRUE,0.07184027190201378,0.05666821724074509,0.3180733973475941,0.5756924119078671,npp_top50
+respiration,50,30668,TRUE,0.01272643029831739,0.008833376415770582,0.6678416404659127,0.8399758772056891,respiration_top50

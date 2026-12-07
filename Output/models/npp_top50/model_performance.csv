@@ -1,0 +1,2 @@
+model,response,n_training,n_test,n_predictors,tuned,tuning_grid,parameters_from,n_tuning_combinations,mtry,min.node.size,sample.fraction,num.trees,test_RMSE,test_R2,OOB_prediction_error,OOB_RMSE,OOB_R2
+npp_top50,EpiNPP_mgC_L,224,97,50,TRUE,efficient,npp_top50,72,1,9,0.632,500,0.07184027190201378,0.3180733973475941,0.0029216684179141253,0.0540524598692245,0.5791941409123393
