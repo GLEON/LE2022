@@ -1,0 +1,647 @@
+response,sampledate,date,season,year,dataset
+npp,2016-05-18,18May2016,Clearwater,2016,training
+npp,2012-04-02,02Apr2012,Spring,2012,training
+npp,2019-04-20,20Apr2019,Spring,2019,training
+npp,2010-08-30,30Aug2010,Late Summer,2010,training
+npp,2015-07-13,13Jul2015,Late Summer,2015,training
+npp,2012-06-29,29Jun2012,Early Summer,2012,training
+npp,2013-08-23,23Aug2013,Late Summer,2013,training
+npp,2018-07-24,24Jul2018,Late Summer,2018,training
+npp,2015-05-31,31May2015,Clearwater,2015,training
+npp,2013-05-16,16May2013,Spring,2013,training
+npp,2018-07-09,09Jul2018,Late Summer,2018,training
+npp,2015-05-09,09May2015,Spring,2015,training
+npp,2018-08-25,25Aug2018,Late Summer,2018,training
+npp,2018-08-20,20Aug2018,Late Summer,2018,training
+npp,2017-08-30,30Aug2017,Late Summer,2017,training
+npp,2013-08-15,15Aug2013,Late Summer,2013,training
+npp,2013-07-03,03Jul2013,Early Summer,2013,training
+npp,2015-07-01,01Jul2015,Early Summer,2015,training
+npp,2018-08-31,31Aug2018,Late Summer,2018,training
+npp,2015-08-25,25Aug2015,Late Summer,2015,training
+npp,2013-05-21,21May2013,Clearwater,2013,training
+npp,2016-07-08,08Jul2016,Late Summer,2016,training
+npp,2014-06-08,08Jun2014,Clearwater,2014,training
+npp,2015-08-05,05Aug2015,Late Summer,2015,training
+npp,2012-06-15,15Jun2012,Early Summer,2012,training
+npp,2017-11-03,03Nov2017,Fall,2017,training
+npp,2018-06-12,12Jun2018,Early Summer,2018,training
+npp,2015-07-26,26Jul2015,Late Summer,2015,training
+npp,2014-08-03,03Aug2014,Late Summer,2014,training
+npp,2010-09-14,14Sep2010,Late Summer,2010,training
+npp,2012-10-22,22Oct2012,Fall,2012,training
+npp,2017-06-17,17Jun2017,Early Summer,2017,training
+npp,2011-08-22,22Aug2011,Late Summer,2011,training
+npp,2014-05-07,07May2014,Spring,2014,training
+npp,2012-09-07,07Sep2012,Late Summer,2012,training
+npp,2018-08-08,08Aug2018,Late Summer,2018,training
+npp,2015-08-07,07Aug2015,Late Summer,2015,training
+npp,2015-07-15,15Jul2015,Late Summer,2015,training
+npp,2018-06-21,21Jun2018,Early Summer,2018,training
+npp,2014-06-30,30Jun2014,Early Summer,2014,training
+npp,2018-07-27,27Jul2018,Late Summer,2018,training
+npp,2010-08-05,05Aug2010,Late Summer,2010,training
+npp,2015-07-30,30Jul2015,Late Summer,2015,training
+npp,2012-06-22,22Jun2012,Early Summer,2012,training
+npp,2012-06-02,02Jun2012,Clearwater,2012,training
+npp,2010-02-13,13Feb2010,Ice-on,2010,training
+npp,2016-09-09,09Sep2016,Late Summer,2016,training
+npp,2010-02-26,26Feb2010,Ice-on,2010,training
+npp,2016-09-23,23Sep2016,Late Summer,2016,training
+npp,2012-10-08,08Oct2012,Fall,2012,training
+npp,2011-09-04,04Sep2011,Late Summer,2011,training
+npp,2015-09-16,16Sep2015,Late Summer,2015,training
+npp,2013-07-24,24Jul2013,Late Summer,2013,training
+npp,2016-06-21,21Jun2016,Early Summer,2016,training
+npp,2014-09-03,03Sep2014,Late Summer,2014,training
+npp,2017-08-01,01Aug2017,Late Summer,2017,training
+npp,2016-09-01,01Sep2016,Late Summer,2016,training
+npp,2013-05-28,28May2013,Clearwater,2013,training
+npp,2017-07-24,24Jul2017,Late Summer,2017,training
+npp,2015-08-09,09Aug2015,Late Summer,2015,training
+npp,2010-12-03,03Dec2010,Fall,2010,training
+npp,2015-04-27,27Apr2015,Spring,2015,training
+npp,2016-06-13,13Jun2016,Early Summer,2016,training
+npp,2016-05-12,12May2016,Clearwater,2016,training
+npp,2013-09-16,16Sep2013,Late Summer,2013,training
+npp,2015-07-07,07Jul2015,Late Summer,2015,training
+npp,2017-09-22,22Sep2017,Late Summer,2017,training
+npp,2010-06-15,15Jun2010,Early Summer,2010,training
+npp,2019-02-22,22Feb2019,Ice-on,2019,training
+npp,2016-10-28,28Oct2016,Fall,2016,training
+npp,2014-07-20,20Jul2014,Late Summer,2014,training
+npp,2015-03-07,07Mar2015,Ice-on,2015,training
+npp,2015-06-16,16Jun2015,Early Summer,2015,training
+npp,2017-06-24,24Jun2017,Early Summer,2017,training
+npp,2017-06-13,13Jun2017,Early Summer,2017,training
+npp,2017-07-08,08Jul2017,Late Summer,2017,training
+npp,2018-11-08,08Nov2018,Fall,2018,training
+npp,2014-06-17,17Jun2014,Early Summer,2014,training
+npp,2018-09-14,14Sep2018,Late Summer,2018,training
+npp,2016-04-06,06Apr2016,Spring,2016,training
+npp,2017-09-07,07Sep2017,Late Summer,2017,training
+npp,2011-05-18,18May2011,Spring,2011,training
+npp,2014-09-11,11Sep2014,Late Summer,2014,training
+npp,2019-04-24,24Apr2019,Spring,2019,training
+npp,2015-04-11,11Apr2015,Spring,2015,training
+npp,2014-07-24,24Jul2014,Late Summer,2014,training
+npp,2012-09-21,21Sep2012,Late Summer,2012,training
+npp,2012-09-13,13Sep2012,Late Summer,2012,training
+npp,2017-10-20,20Oct2017,Late Summer,2017,training
+npp,2016-10-21,21Oct2016,Late Summer,2016,training
+npp,2014-06-18,18Jun2014,Early Summer,2014,training
+npp,2015-06-02,02Jun2015,Clearwater,2015,training
+npp,2016-10-19,19Oct2016,Late Summer,2016,training
+npp,2018-06-05,05Jun2018,Early Summer,2018,training
+npp,2018-08-06,06Aug2018,Late Summer,2018,training
+npp,2014-07-17,17Jul2014,Late Summer,2014,training
+npp,2015-06-25,25Jun2015,Early Summer,2015,training
+npp,2016-07-27,27Jul2016,Late Summer,2016,training
+npp,2015-05-24,24May2015,Spring,2015,training
+npp,2015-08-03,03Aug2015,Late Summer,2015,training
+npp,2016-04-13,13Apr2016,Spring,2016,training
+npp,2014-09-21,21Sep2014,Late Summer,2014,training
+npp,2011-07-12,12Jul2011,Early Summer,2011,training
+npp,2014-09-28,28Sep2014,Late Summer,2014,training
+npp,2015-07-21,21Jul2015,Late Summer,2015,training
+npp,2018-05-24,24May2018,Clearwater,2018,training
+npp,2016-05-16,16May2016,Clearwater,2016,training
+npp,2017-07-11,11Jul2017,Late Summer,2017,training
+npp,2016-09-16,16Sep2016,Late Summer,2016,training
+npp,2014-08-22,22Aug2014,Late Summer,2014,training
+npp,2012-11-16,16Nov2012,Fall,2012,training
+npp,2017-08-18,18Aug2017,Late Summer,2017,training
+npp,2018-08-01,01Aug2018,Late Summer,2018,training
+npp,2018-05-07,07May2018,Spring,2018,training
+npp,2015-05-27,27May2015,Clearwater,2015,training
+npp,2016-07-22,22Jul2016,Late Summer,2016,training
+npp,2010-01-29,29Jan2010,Ice-on,2010,training
+npp,2014-11-02,02Nov2014,Fall,2014,training
+npp,2010-07-06,06Jul2010,Late Summer,2010,training
+npp,2017-08-08,08Aug2017,Late Summer,2017,training
+npp,2018-07-17,17Jul2018,Late Summer,2018,training
+npp,2016-06-08,08Jun2016,Early Summer,2016,training
+npp,2014-08-27,27Aug2014,Late Summer,2014,training
+npp,2016-08-25,25Aug2016,Late Summer,2016,training
+npp,2010-10-29,29Oct2010,Fall,2010,training
+npp,2012-11-05,05Nov2012,Fall,2012,training
+npp,2014-07-08,08Jul2014,Early Summer,2014,training
+npp,2016-07-20,20Jul2016,Late Summer,2016,training
+npp,2015-07-19,19Jul2015,Late Summer,2015,training
+npp,2017-05-12,12May2017,Spring,2017,training
+npp,2014-09-24,24Sep2014,Late Summer,2014,training
+npp,2013-08-01,01Aug2013,Late Summer,2013,training
+npp,2014-09-17,17Sep2014,Late Summer,2014,training
+npp,2011-05-03,03May2011,Spring,2011,training
+npp,2018-04-25,25Apr2018,Spring,2018,training
+npp,2014-05-28,28May2014,Spring,2014,training
+npp,2013-08-09,09Aug2013,Late Summer,2013,training
+npp,2012-07-20,20Jul2012,Late Summer,2012,training
+npp,2018-06-18,18Jun2018,Early Summer,2018,training
+npp,2015-05-02,02May2015,Spring,2015,training
+npp,2016-11-11,11Nov2016,Fall,2016,training
+npp,2014-11-09,09Nov2014,Fall,2014,training
+npp,2013-06-20,20Jun2013,Early Summer,2013,training
+npp,2013-08-06,06Aug2013,Late Summer,2013,training
+npp,2015-06-12,12Jun2015,Early Summer,2015,training
+npp,2012-08-03,03Aug2012,Late Summer,2012,training
+npp,2014-08-05,05Aug2014,Late Summer,2014,training
+npp,2016-05-06,06May2016,Clearwater,2016,training
+npp,2019-03-08,08Mar2019,Ice-on,2019,training
+npp,2014-10-01,01Oct2014,Late Summer,2014,training
+npp,2017-05-25,25May2017,Clearwater,2017,training
+npp,2016-04-29,29Apr2016,Spring,2016,training
+npp,2018-09-22,22Sep2018,Late Summer,2018,training
+npp,2014-06-24,24Jun2014,Early Summer,2014,training
+npp,2014-08-29,29Aug2014,Late Summer,2014,training
+npp,2015-08-22,22Aug2015,Late Summer,2015,training
+npp,2013-05-31,31May2013,Clearwater,2013,training
+npp,2011-09-21,21Sep2011,Late Summer,2011,training
+npp,2015-06-04,04Jun2015,Clearwater,2015,training
+npp,2018-05-29,29May2018,Clearwater,2018,training
+npp,2014-06-19,19Jun2014,Early Summer,2014,training
+npp,2017-10-13,13Oct2017,Late Summer,2017,training
+npp,2011-10-03,03Oct2011,Late Summer,2011,training
+npp,2018-09-04,04Sep2018,Late Summer,2018,training
+npp,2011-11-01,01Nov2011,Fall,2011,training
+npp,2018-10-31,31Oct2018,Fall,2018,training
+npp,2019-03-01,01Mar2019,Ice-on,2019,training
+npp,2018-09-29,29Sep2018,Late Summer,2018,training
+npp,2014-05-23,23May2014,Spring,2014,training
+npp,2013-09-06,06Sep2013,Late Summer,2013,training
+npp,2015-07-28,28Jul2015,Late Summer,2015,training
+npp,2016-04-20,20Apr2016,Spring,2016,training
+npp,2013-04-30,30Apr2013,Spring,2013,training
+npp,2015-10-25,25Oct2015,Fall,2015,training
+npp,2015-08-13,13Aug2015,Late Summer,2015,training
+npp,2014-10-16,16Oct2014,Fall,2014,training
+npp,2014-08-06,06Aug2014,Late Summer,2014,training
+npp,2014-06-16,16Jun2014,Early Summer,2014,training
+npp,2015-05-28,28May2015,Clearwater,2015,training
+npp,2013-07-18,18Jul2013,Late Summer,2013,training
+npp,2014-08-26,26Aug2014,Late Summer,2014,training
+npp,2015-09-26,26Sep2015,Late Summer,2015,training
+npp,2018-08-16,16Aug2018,Late Summer,2018,training
+npp,2012-09-27,27Sep2012,Late Summer,2012,training
+npp,2015-06-27,27Jun2015,Early Summer,2015,training
+npp,2016-07-06,06Jul2016,Late Summer,2016,training
+npp,2014-10-11,11Oct2014,Late Summer,2014,training
+npp,2013-07-11,11Jul2013,Late Summer,2013,training
+npp,2016-09-28,28Sep2016,Late Summer,2016,training
+npp,2016-06-30,30Jun2016,Early Summer,2016,training
+npp,2015-10-22,22Oct2015,Fall,2015,training
+npp,2013-08-30,30Aug2013,Late Summer,2013,training
+npp,2015-09-13,13Sep2015,Late Summer,2015,training
+npp,2015-08-30,30Aug2015,Late Summer,2015,training
+npp,2017-08-24,24Aug2017,Late Summer,2017,training
+npp,2014-08-25,25Aug2014,Late Summer,2014,training
+npp,2018-07-06,06Jul2018,Late Summer,2018,training
+npp,2012-08-31,31Aug2012,Late Summer,2012,training
+npp,2013-06-03,03Jun2013,Clearwater,2013,training
+npp,2015-02-15,15Feb2015,Ice-on,2015,training
+npp,2015-07-03,03Jul2015,Early Summer,2015,training
+npp,2015-05-19,19May2015,Spring,2015,training
+npp,2016-08-22,22Aug2016,Late Summer,2016,training
+npp,2015-10-06,06Oct2015,Late Summer,2015,training
+npp,2012-07-13,13Jul2012,Late Summer,2012,training
+npp,2013-05-24,24May2013,Clearwater,2013,training
+npp,2017-06-27,27Jun2017,Early Summer,2017,training
+npp,2017-07-18,18Jul2017,Late Summer,2017,training
+npp,2017-12-01,01Dec2017,Fall,2017,training
+npp,2015-06-19,19Jun2015,Early Summer,2015,training
+npp,2015-11-03,03Nov2015,Fall,2015,training
+npp,2015-10-18,18Oct2015,Fall,2015,training
+npp,2015-06-23,23Jun2015,Early Summer,2015,training
+npp,2016-08-30,30Aug2016,Late Summer,2016,training
+npp,2015-10-04,04Oct2015,Late Summer,2015,training
+npp,2014-08-28,28Aug2014,Late Summer,2014,training
+npp,2015-08-19,19Aug2015,Late Summer,2015,training
+npp,2014-07-04,04Jul2014,Early Summer,2014,training
+npp,2014-07-27,27Jul2014,Late Summer,2014,training
+npp,2015-08-16,16Aug2015,Late Summer,2015,training
+npp,2018-06-07,07Jun2018,Early Summer,2018,training
+npp,2016-05-26,26May2016,Clearwater,2016,training
+npp,2014-08-24,24Aug2014,Late Summer,2014,training
+npp,2015-10-10,10Oct2015,Late Summer,2015,training
+npp,2014-08-01,01Aug2014,Late Summer,2014,test
+npp,2015-08-01,01Aug2015,Late Summer,2015,test
+npp,2011-06-01,01Jun2011,Clearwater,2011,test
+npp,2015-09-01,01Sep2015,Late Summer,2015,test
+npp,2010-06-02,02Jun2010,Clearwater,2010,test
+npp,2016-06-02,02Jun2016,Early Summer,2016,test
+npp,2017-06-02,02Jun2017,Clearwater,2017,test
+npp,2018-07-03,03Jul2018,Early Summer,2018,test
+npp,2017-10-04,04Oct2017,Late Summer,2017,test
+npp,2017-08-05,05Aug2017,Late Summer,2017,test
+npp,2015-06-05,05Jun2015,Clearwater,2015,test
+npp,2012-05-05,05May2012,Clearwater,2012,test
+npp,2014-10-05,05Oct2014,Late Summer,2014,test
+npp,2018-10-05,05Oct2018,Late Summer,2018,test
+npp,2012-07-06,06Jul2012,Late Summer,2012,test
+npp,2014-08-07,07Aug2014,Late Summer,2014,test
+npp,2017-06-07,07Jun2017,Clearwater,2017,test
+npp,2013-05-07,07May2013,Spring,2013,test
+npp,2016-10-07,07Oct2016,Late Summer,2016,test
+npp,2014-09-07,07Sep2014,Late Summer,2014,test
+npp,2012-06-08,08Jun2012,Clearwater,2012,test
+npp,2015-06-08,08Jun2015,Clearwater,2015,test
+npp,2011-08-09,09Aug2011,Late Summer,2011,test
+npp,2012-11-09,09Nov2012,Fall,2012,test
+npp,2016-08-10,10Aug2016,Late Summer,2016,test
+npp,2015-07-10,10Jul2015,Late Summer,2015,test
+npp,2018-04-11,11Apr2018,Spring,2018,test
+npp,2015-08-11,11Aug2015,Late Summer,2015,test
+npp,2018-07-11,11Jul2018,Late Summer,2018,test
+npp,2012-10-12,12Oct2012,Fall,2012,test
+npp,2013-08-13,13Aug2013,Late Summer,2013,test
+npp,2011-06-13,13Jun2011,Clearwater,2011,test
+npp,2013-06-13,13Jun2013,Clearwater,2013,test
+npp,2013-05-13,13May2013,Spring,2013,test
+npp,2010-10-13,13Oct2010,Fall,2010,test
+npp,2018-10-13,13Oct2018,Late Summer,2018,test
+npp,2014-09-13,13Sep2014,Late Summer,2014,test
+npp,2018-08-14,14Aug2018,Late Summer,2018,test
+npp,2017-07-14,14Jul2017,Late Summer,2017,test
+npp,2018-06-14,14Jun2018,Early Summer,2018,test
+npp,2013-11-14,14Nov2013,Fall,2013,test
+npp,2016-10-14,14Oct2016,Late Summer,2016,test
+npp,2014-08-15,15Aug2014,Late Summer,2014,test
+npp,2010-07-15,15Jul2010,Late Summer,2010,test
+npp,2012-03-15,15Mar2012,Spring,2012,test
+npp,2014-05-15,15May2014,Spring,2014,test
+npp,2015-10-15,15Oct2015,Fall,2015,test
+npp,2017-09-15,15Sep2017,Late Summer,2017,test
+npp,2017-06-16,16Jun2017,Early Summer,2017,test
+npp,2016-11-16,16Nov2016,Fall,2016,test
+npp,2010-08-17,17Aug2010,Late Summer,2010,test
+npp,2012-08-17,17Aug2012,Late Summer,2012,test
+npp,2012-05-17,17May2012,Clearwater,2012,test
+npp,2014-08-18,18Aug2014,Late Summer,2014,test
+npp,2011-01-18,18Jan2011,Ice-on,2011,test
+npp,2017-06-18,18Jun2017,Early Summer,2017,test
+npp,2010-05-18,18May2010,Clearwater,2010,test
+npp,2014-08-19,19Aug2014,Late Summer,2014,test
+npp,2018-01-19,19Jan2018,Ice-on,2018,test
+npp,2018-07-19,19Jul2018,Late Summer,2018,test
+npp,2019-03-19,19Mar2019,Ice-on,2019,test
+npp,2015-09-19,19Sep2015,Late Summer,2015,test
+npp,2010-04-20,20Apr2010,Spring,2010,test
+npp,2018-04-20,20Apr2018,Spring,2018,test
+npp,2014-08-20,20Aug2014,Late Summer,2014,test
+npp,2017-06-20,20Jun2017,Early Summer,2017,test
+npp,2016-05-20,20May2016,Clearwater,2016,test
+npp,2017-04-21,21Apr2017,Spring,2017,test
+npp,2014-08-21,21Aug2014,Late Summer,2014,test
+npp,2010-06-21,21Jun2010,Early Summer,2010,test
+npp,2016-04-22,22Apr2016,Spring,2016,test
+npp,2015-09-22,22Sep2015,Late Summer,2015,test
+npp,2016-06-23,23Jun2016,Early Summer,2016,test
+npp,2016-05-23,23May2016,Clearwater,2016,test
+npp,2017-05-23,23May2017,Clearwater,2017,test
+npp,2012-08-24,24Aug2012,Late Summer,2012,test
+npp,2015-07-24,24Jul2015,Late Summer,2015,test
+npp,2018-10-24,24Oct2018,Fall,2018,test
+npp,2011-07-25,25Jul2011,Late Summer,2011,test
+npp,2014-06-26,26Jun2014,Early Summer,2014,test
+npp,2018-06-26,26Jun2018,Early Summer,2018,test
+npp,2012-10-26,26Oct2012,Fall,2012,test
+npp,2010-09-26,26Sep2010,Late Summer,2010,test
+npp,2010-07-27,27Jul2010,Late Summer,2010,test
+npp,2012-07-27,27Jul2012,Late Summer,2012,test
+npp,2017-07-27,27Jul2017,Late Summer,2017,test
+npp,2013-06-27,27Jun2013,Early Summer,2013,test
+npp,2011-02-28,28Feb2011,Ice-on,2011,test
+npp,2011-06-28,28Jun2011,Early Summer,2011,test
+npp,2018-06-28,28Jun2018,Early Summer,2018,test
+npp,2013-07-29,29Jul2013,Late Summer,2013,test
+npp,2016-07-29,29Jul2016,Late Summer,2016,test
+npp,2015-06-29,29Jun2015,Early Summer,2015,test
+npp,2014-05-29,29May2014,Clearwater,2014,test
+npp,2014-05-30,30May2014,Clearwater,2014,test
+npp,2011-11-30,30Nov2011,Fall,2011,test
+npp,2014-08-31,31Aug2014,Late Summer,2014,test
+respiration,2014-08-31,31Aug2014,Late Summer,2014,training
+respiration,2014-07-17,17Jul2014,Late Summer,2014,training
+respiration,2011-07-25,25Jul2011,Late Summer,2011,training
+respiration,2016-10-21,21Oct2016,Late Summer,2016,training
+respiration,2017-09-07,07Sep2017,Late Summer,2017,training
+respiration,2015-05-02,02May2015,Spring,2015,training
+respiration,2014-08-20,20Aug2014,Late Summer,2014,training
+respiration,2012-08-03,03Aug2012,Late Summer,2012,training
+respiration,2015-07-19,19Jul2015,Late Summer,2015,training
+respiration,2015-09-22,22Sep2015,Late Summer,2015,training
+respiration,2018-10-13,13Oct2018,Late Summer,2018,training
+respiration,2013-06-27,27Jun2013,Early Summer,2013,training
+respiration,2011-05-03,03May2011,Spring,2011,training
+respiration,2011-11-30,30Nov2011,Fall,2011,training
+respiration,2011-06-13,13Jun2011,Clearwater,2011,training
+respiration,2015-07-03,03Jul2015,Early Summer,2015,training
+respiration,2019-04-20,20Apr2019,Spring,2019,training
+respiration,2016-09-16,16Sep2016,Late Summer,2016,training
+respiration,2019-03-08,08Mar2019,Ice-on,2019,training
+respiration,2014-06-08,08Jun2014,Clearwater,2014,training
+respiration,2017-06-13,13Jun2017,Early Summer,2017,training
+respiration,2014-10-01,01Oct2014,Late Summer,2014,training
+respiration,2018-06-14,14Jun2018,Early Summer,2018,training
+respiration,2015-06-02,02Jun2015,Clearwater,2015,training
+respiration,2014-10-16,16Oct2014,Fall,2014,training
+respiration,2016-06-08,08Jun2016,Early Summer,2016,training
+respiration,2016-09-01,01Sep2016,Late Summer,2016,training
+respiration,2013-09-16,16Sep2013,Late Summer,2013,training
+respiration,2016-08-30,30Aug2016,Late Summer,2016,training
+respiration,2017-08-05,05Aug2017,Late Summer,2017,training
+respiration,2017-05-12,12May2017,Spring,2017,training
+respiration,2016-09-28,28Sep2016,Late Summer,2016,training
+respiration,2015-08-19,19Aug2015,Late Summer,2015,training
+respiration,2011-05-18,18May2011,Spring,2011,training
+respiration,2019-03-19,19Mar2019,Ice-on,2019,training
+respiration,2015-10-06,06Oct2015,Late Summer,2015,training
+respiration,2016-04-22,22Apr2016,Spring,2016,training
+respiration,2016-10-19,19Oct2016,Late Summer,2016,training
+respiration,2017-06-16,16Jun2017,Early Summer,2017,training
+respiration,2018-06-26,26Jun2018,Early Summer,2018,training
+respiration,2013-05-24,24May2013,Clearwater,2013,training
+respiration,2015-07-30,30Jul2015,Late Summer,2015,training
+respiration,2015-07-10,10Jul2015,Late Summer,2015,training
+respiration,2012-07-20,20Jul2012,Late Summer,2012,training
+respiration,2010-04-20,20Apr2010,Spring,2010,training
+respiration,2015-08-05,05Aug2015,Late Summer,2015,training
+respiration,2013-07-11,11Jul2013,Late Summer,2013,training
+respiration,2018-05-29,29May2018,Clearwater,2018,training
+respiration,2013-06-20,20Jun2013,Early Summer,2013,training
+respiration,2015-08-25,25Aug2015,Late Summer,2015,training
+respiration,2016-05-12,12May2016,Clearwater,2016,training
+respiration,2017-06-07,07Jun2017,Clearwater,2017,training
+respiration,2018-06-12,12Jun2018,Early Summer,2018,training
+respiration,2012-03-15,15Mar2012,Spring,2012,training
+respiration,2014-09-21,21Sep2014,Late Summer,2014,training
+respiration,2015-06-23,23Jun2015,Early Summer,2015,training
+respiration,2015-03-07,07Mar2015,Ice-on,2015,training
+respiration,2015-06-29,29Jun2015,Early Summer,2015,training
+respiration,2017-08-18,18Aug2017,Late Summer,2017,training
+respiration,2012-10-08,08Oct2012,Fall,2012,training
+respiration,2014-07-27,27Jul2014,Late Summer,2014,training
+respiration,2013-07-03,03Jul2013,Early Summer,2013,training
+respiration,2014-05-15,15May2014,Spring,2014,training
+respiration,2017-07-18,18Jul2017,Late Summer,2017,training
+respiration,2018-08-14,14Aug2018,Late Summer,2018,training
+respiration,2015-04-27,27Apr2015,Spring,2015,training
+respiration,2010-07-15,15Jul2010,Late Summer,2010,training
+respiration,2010-09-14,14Sep2010,Late Summer,2010,training
+respiration,2014-08-18,18Aug2014,Late Summer,2014,training
+respiration,2015-06-19,19Jun2015,Early Summer,2015,training
+respiration,2017-07-27,27Jul2017,Late Summer,2017,training
+respiration,2010-12-03,03Dec2010,Fall,2010,training
+respiration,2017-06-02,02Jun2017,Clearwater,2017,training
+respiration,2010-06-21,21Jun2010,Early Summer,2010,training
+respiration,2012-07-13,13Jul2012,Late Summer,2012,training
+respiration,2013-05-31,31May2013,Clearwater,2013,training
+respiration,2016-08-22,22Aug2016,Late Summer,2016,training
+respiration,2016-09-09,09Sep2016,Late Summer,2016,training
+respiration,2012-11-09,09Nov2012,Fall,2012,training
+respiration,2011-06-01,01Jun2011,Clearwater,2011,training
+respiration,2018-06-05,05Jun2018,Early Summer,2018,training
+respiration,2018-05-07,07May2018,Spring,2018,training
+respiration,2015-06-05,05Jun2015,Clearwater,2015,training
+respiration,2016-10-14,14Oct2016,Late Summer,2016,training
+respiration,2013-11-14,14Nov2013,Fall,2013,training
+respiration,2013-05-21,21May2013,Clearwater,2013,training
+respiration,2018-08-08,08Aug2018,Late Summer,2018,training
+respiration,2015-10-18,18Oct2015,Fall,2015,training
+respiration,2018-07-11,11Jul2018,Late Summer,2018,training
+respiration,2014-07-24,24Jul2014,Late Summer,2014,training
+respiration,2015-07-13,13Jul2015,Late Summer,2015,training
+respiration,2016-07-22,22Jul2016,Late Summer,2016,training
+respiration,2016-04-20,20Apr2016,Spring,2016,training
+respiration,2017-10-20,20Oct2017,Late Summer,2017,training
+respiration,2014-08-19,19Aug2014,Late Summer,2014,training
+respiration,2014-09-17,17Sep2014,Late Summer,2014,training
+respiration,2014-08-15,15Aug2014,Late Summer,2014,training
+respiration,2014-05-23,23May2014,Spring,2014,training
+respiration,2014-07-08,08Jul2014,Early Summer,2014,training
+respiration,2017-09-22,22Sep2017,Late Summer,2017,training
+respiration,2014-06-10,10Jun2014,Clearwater,2014,training
+respiration,2010-08-05,05Aug2010,Late Summer,2010,training
+respiration,2018-07-06,06Jul2018,Late Summer,2018,training
+respiration,2015-06-16,16Jun2015,Early Summer,2015,training
+respiration,2010-09-26,26Sep2010,Late Summer,2010,training
+respiration,2018-07-19,19Jul2018,Late Summer,2018,training
+respiration,2015-09-19,19Sep2015,Late Summer,2015,training
+respiration,2017-08-01,01Aug2017,Late Summer,2017,training
+respiration,2014-06-16,16Jun2014,Early Summer,2014,training
+respiration,2015-11-03,03Nov2015,Fall,2015,training
+respiration,2015-07-28,28Jul2015,Late Summer,2015,training
+respiration,2013-05-16,16May2013,Spring,2013,training
+respiration,2017-08-24,24Aug2017,Late Summer,2017,training
+respiration,2018-05-24,24May2018,Clearwater,2018,training
+respiration,2014-09-11,11Sep2014,Late Summer,2014,training
+respiration,2012-06-29,29Jun2012,Early Summer,2012,training
+respiration,2015-06-08,08Jun2015,Clearwater,2015,training
+respiration,2018-08-31,31Aug2018,Late Summer,2018,training
+respiration,2014-05-29,29May2014,Clearwater,2014,training
+respiration,2014-07-04,04Jul2014,Early Summer,2014,training
+respiration,2014-06-24,24Jun2014,Early Summer,2014,training
+respiration,2015-07-15,15Jul2015,Late Summer,2015,training
+respiration,2011-08-09,09Aug2011,Late Summer,2011,training
+respiration,2013-08-23,23Aug2013,Late Summer,2013,training
+respiration,2018-09-29,29Sep2018,Late Summer,2018,training
+respiration,2015-09-16,16Sep2015,Late Summer,2015,training
+respiration,2018-10-24,24Oct2018,Fall,2018,training
+respiration,2016-06-21,21Jun2016,Early Summer,2016,training
+respiration,2017-06-24,24Jun2017,Early Summer,2017,training
+respiration,2014-09-24,24Sep2014,Late Summer,2014,training
+respiration,2015-10-22,22Oct2015,Fall,2015,training
+respiration,2013-04-30,30Apr2013,Spring,2013,training
+respiration,2016-05-06,06May2016,Clearwater,2016,training
+respiration,2017-11-03,03Nov2017,Fall,2017,training
+respiration,2013-06-10,10Jun2013,Clearwater,2013,training
+respiration,2016-05-20,20May2016,Clearwater,2016,training
+respiration,2014-05-28,28May2014,Spring,2014,training
+respiration,2015-08-11,11Aug2015,Late Summer,2015,training
+respiration,2011-11-01,01Nov2011,Fall,2011,training
+respiration,2016-07-06,06Jul2016,Late Summer,2016,training
+respiration,2013-05-07,07May2013,Spring,2013,training
+respiration,2010-02-26,26Feb2010,Ice-on,2010,training
+respiration,2017-06-18,18Jun2017,Early Summer,2017,training
+respiration,2017-07-11,11Jul2017,Late Summer,2017,training
+respiration,2014-11-09,09Nov2014,Fall,2014,training
+respiration,2010-10-29,29Oct2010,Fall,2010,training
+respiration,2015-10-25,25Oct2015,Fall,2015,training
+respiration,2012-09-21,21Sep2012,Late Summer,2012,training
+respiration,2011-02-28,28Feb2011,Ice-on,2011,training
+respiration,2013-08-13,13Aug2013,Late Summer,2013,training
+respiration,2016-08-25,25Aug2016,Late Summer,2016,training
+respiration,2018-04-11,11Apr2018,Spring,2018,training
+respiration,2015-05-19,19May2015,Spring,2015,training
+respiration,2012-07-27,27Jul2012,Late Summer,2012,training
+respiration,2010-05-18,18May2010,Clearwater,2010,training
+respiration,2018-09-04,04Sep2018,Late Summer,2018,training
+respiration,2015-10-04,04Oct2015,Late Summer,2015,training
+respiration,2014-10-11,11Oct2014,Late Summer,2014,training
+respiration,2013-08-15,15Aug2013,Late Summer,2013,training
+respiration,2016-10-07,07Oct2016,Late Summer,2016,training
+respiration,2018-07-03,03Jul2018,Early Summer,2018,training
+respiration,2016-06-13,13Jun2016,Early Summer,2016,training
+respiration,2014-06-30,30Jun2014,Early Summer,2014,training
+respiration,2016-11-16,16Nov2016,Fall,2016,training
+respiration,2015-08-16,16Aug2015,Late Summer,2015,training
+respiration,2012-08-17,17Aug2012,Late Summer,2012,training
+respiration,2011-10-03,03Oct2011,Late Summer,2011,training
+respiration,2014-08-25,25Aug2014,Late Summer,2014,training
+respiration,2014-06-17,17Jun2014,Early Summer,2014,training
+respiration,2017-08-30,30Aug2017,Late Summer,2017,training
+respiration,2012-05-05,05May2012,Clearwater,2012,training
+respiration,2016-04-29,29Apr2016,Spring,2016,training
+respiration,2017-05-23,23May2017,Clearwater,2017,training
+respiration,2012-10-26,26Oct2012,Fall,2012,training
+respiration,2014-07-20,20Jul2014,Late Summer,2014,training
+respiration,2010-07-27,27Jul2010,Late Summer,2010,training
+respiration,2017-07-08,08Jul2017,Late Summer,2017,training
+respiration,2014-08-21,21Aug2014,Late Summer,2014,training
+respiration,2012-06-02,02Jun2012,Clearwater,2012,training
+respiration,2019-03-01,01Mar2019,Ice-on,2019,training
+respiration,2014-08-01,01Aug2014,Late Summer,2014,training
+respiration,2016-07-20,20Jul2016,Late Summer,2016,training
+respiration,2018-08-16,16Aug2018,Late Summer,2018,training
+respiration,2012-06-08,08Jun2012,Clearwater,2012,training
+respiration,2015-10-15,15Oct2015,Fall,2015,training
+respiration,2015-08-09,09Aug2015,Late Summer,2015,training
+respiration,2017-07-24,24Jul2017,Late Summer,2017,training
+respiration,2014-08-29,29Aug2014,Late Summer,2014,training
+respiration,2016-05-26,26May2016,Clearwater,2016,training
+respiration,2010-01-29,29Jan2010,Ice-on,2010,training
+respiration,2014-08-28,28Aug2014,Late Summer,2014,training
+respiration,2012-09-13,13Sep2012,Late Summer,2012,training
+respiration,2015-08-03,03Aug2015,Late Summer,2015,training
+respiration,2013-08-09,09Aug2013,Late Summer,2013,training
+respiration,2018-08-06,06Aug2018,Late Summer,2018,training
+respiration,2015-06-10,10Jun2015,Early Summer,2015,training
+respiration,2014-08-05,05Aug2014,Late Summer,2014,training
+respiration,2015-06-12,12Jun2015,Early Summer,2015,training
+respiration,2016-04-06,06Apr2016,Spring,2016,training
+respiration,2018-08-01,01Aug2018,Late Summer,2018,training
+respiration,2015-07-01,01Jul2015,Early Summer,2015,training
+respiration,2013-05-13,13May2013,Spring,2013,training
+respiration,2012-11-16,16Nov2012,Fall,2012,training
+respiration,2011-09-04,04Sep2011,Late Summer,2011,training
+respiration,2015-07-21,21Jul2015,Late Summer,2015,training
+respiration,2014-11-02,02Nov2014,Fall,2014,training
+respiration,2010-08-17,17Aug2010,Late Summer,2010,training
+respiration,2012-06-15,15Jun2012,Early Summer,2012,training
+respiration,2015-08-13,13Aug2015,Late Summer,2015,training
+respiration,2017-12-01,01Dec2017,Fall,2017,training
+respiration,2018-07-17,17Jul2018,Late Summer,2018,training
+respiration,2015-09-26,26Sep2015,Late Summer,2015,training
+respiration,2015-06-27,27Jun2015,Early Summer,2015,training
+respiration,2018-01-19,19Jan2018,Ice-on,2018,training
+respiration,2017-10-04,04Oct2017,Late Summer,2017,training
+respiration,2013-08-30,30Aug2013,Late Summer,2013,training
+respiration,2014-08-06,06Aug2014,Late Summer,2014,training
+respiration,2018-04-25,25Apr2018,Spring,2018,training
+respiration,2015-05-28,28May2015,Clearwater,2015,training
+respiration,2017-07-14,14Jul2017,Late Summer,2017,training
+respiration,2018-07-24,24Jul2018,Late Summer,2018,training
+respiration,2012-10-22,22Oct2012,Fall,2012,training
+respiration,2016-06-23,23Jun2016,Early Summer,2016,training
+respiration,2015-06-04,04Jun2015,Clearwater,2015,training
+respiration,2018-10-31,31Oct2018,Fall,2018,training
+respiration,2010-07-06,06Jul2010,Late Summer,2010,training
+respiration,2017-06-20,20Jun2017,Early Summer,2017,training
+respiration,2013-08-01,01Aug2013,Late Summer,2013,test
+respiration,2015-08-01,01Aug2015,Late Summer,2015,test
+respiration,2015-09-01,01Sep2015,Late Summer,2015,test
+respiration,2012-04-02,02Apr2012,Spring,2012,test
+respiration,2010-06-02,02Jun2010,Clearwater,2010,test
+respiration,2016-06-02,02Jun2016,Early Summer,2016,test
+respiration,2014-08-03,03Aug2014,Late Summer,2014,test
+respiration,2013-06-03,03Jun2013,Clearwater,2013,test
+respiration,2014-09-03,03Sep2014,Late Summer,2014,test
+respiration,2012-11-05,05Nov2012,Fall,2012,test
+respiration,2014-10-05,05Oct2014,Late Summer,2014,test
+respiration,2018-10-05,05Oct2018,Late Summer,2018,test
+respiration,2013-08-06,06Aug2013,Late Summer,2013,test
+respiration,2012-07-06,06Jul2012,Late Summer,2012,test
+respiration,2013-09-06,06Sep2013,Late Summer,2013,test
+respiration,2014-08-07,07Aug2014,Late Summer,2014,test
+respiration,2015-08-07,07Aug2015,Late Summer,2015,test
+respiration,2015-07-07,07Jul2015,Late Summer,2015,test
+respiration,2018-06-07,07Jun2018,Early Summer,2018,test
+respiration,2014-05-07,07May2014,Spring,2014,test
+respiration,2012-09-07,07Sep2012,Late Summer,2012,test
+respiration,2014-09-07,07Sep2014,Late Summer,2014,test
+respiration,2017-08-08,08Aug2017,Late Summer,2017,test
+respiration,2016-07-08,08Jul2016,Late Summer,2016,test
+respiration,2018-11-08,08Nov2018,Fall,2018,test
+respiration,2018-07-09,09Jul2018,Late Summer,2018,test
+respiration,2017-06-09,09Jun2017,Clearwater,2017,test
+respiration,2015-05-09,09May2015,Spring,2015,test
+respiration,2016-08-10,10Aug2016,Late Summer,2016,test
+respiration,2015-10-10,10Oct2015,Late Summer,2015,test
+respiration,2015-04-11,11Apr2015,Spring,2015,test
+respiration,2016-11-11,11Nov2016,Fall,2016,test
+respiration,2011-07-12,12Jul2011,Early Summer,2011,test
+respiration,2012-10-12,12Oct2012,Fall,2012,test
+respiration,2016-04-13,13Apr2016,Spring,2016,test
+respiration,2010-02-13,13Feb2010,Ice-on,2010,test
+respiration,2013-06-13,13Jun2013,Clearwater,2013,test
+respiration,2010-10-13,13Oct2010,Fall,2010,test
+respiration,2017-10-13,13Oct2017,Late Summer,2017,test
+respiration,2014-09-13,13Sep2014,Late Summer,2014,test
+respiration,2015-09-13,13Sep2015,Late Summer,2015,test
+respiration,2018-09-14,14Sep2018,Late Summer,2018,test
+respiration,2015-02-15,15Feb2015,Ice-on,2015,test
+respiration,2010-06-15,15Jun2010,Early Summer,2010,test
+respiration,2017-09-15,15Sep2017,Late Summer,2017,test
+respiration,2016-05-16,16May2016,Clearwater,2016,test
+respiration,2017-06-17,17Jun2017,Early Summer,2017,test
+respiration,2012-05-17,17May2012,Clearwater,2012,test
+respiration,2011-01-18,18Jan2011,Ice-on,2011,test
+respiration,2013-07-18,18Jul2013,Late Summer,2013,test
+respiration,2014-06-18,18Jun2014,Early Summer,2014,test
+respiration,2018-06-18,18Jun2018,Early Summer,2018,test
+respiration,2016-05-18,18May2016,Clearwater,2016,test
+respiration,2014-06-19,19Jun2014,Early Summer,2014,test
+respiration,2018-04-20,20Apr2018,Spring,2018,test
+respiration,2018-08-20,20Aug2018,Late Summer,2018,test
+respiration,2017-04-21,21Apr2017,Spring,2017,test
+respiration,2018-06-21,21Jun2018,Early Summer,2018,test
+respiration,2011-09-21,21Sep2011,Late Summer,2011,test
+respiration,2011-08-22,22Aug2011,Late Summer,2011,test
+respiration,2014-08-22,22Aug2014,Late Summer,2014,test
+respiration,2015-08-22,22Aug2015,Late Summer,2015,test
+respiration,2019-02-22,22Feb2019,Ice-on,2019,test
+respiration,2012-06-22,22Jun2012,Early Summer,2012,test
+respiration,2018-09-22,22Sep2018,Late Summer,2018,test
+respiration,2016-05-23,23May2016,Clearwater,2016,test
+respiration,2016-09-23,23Sep2016,Late Summer,2016,test
+respiration,2019-04-24,24Apr2019,Spring,2019,test
+respiration,2012-08-24,24Aug2012,Late Summer,2012,test
+respiration,2014-08-24,24Aug2014,Late Summer,2014,test
+respiration,2013-07-24,24Jul2013,Late Summer,2013,test
+respiration,2015-07-24,24Jul2015,Late Summer,2015,test
+respiration,2015-05-24,24May2015,Spring,2015,test
+respiration,2018-08-25,25Aug2018,Late Summer,2018,test
+respiration,2015-06-25,25Jun2015,Early Summer,2015,test
+respiration,2017-05-25,25May2017,Clearwater,2017,test
+respiration,2014-08-26,26Aug2014,Late Summer,2014,test
+respiration,2015-07-26,26Jul2015,Late Summer,2015,test
+respiration,2014-06-26,26Jun2014,Early Summer,2014,test
+respiration,2014-08-27,27Aug2014,Late Summer,2014,test
+respiration,2016-07-27,27Jul2016,Late Summer,2016,test
+respiration,2018-07-27,27Jul2018,Late Summer,2018,test
+respiration,2017-06-27,27Jun2017,Early Summer,2017,test
+respiration,2015-05-27,27May2015,Clearwater,2015,test
+respiration,2012-09-27,27Sep2012,Late Summer,2012,test
+respiration,2011-06-28,28Jun2011,Early Summer,2011,test
+respiration,2018-06-28,28Jun2018,Early Summer,2018,test
+respiration,2013-05-28,28May2013,Clearwater,2013,test
+respiration,2016-10-28,28Oct2016,Fall,2016,test
+respiration,2014-09-28,28Sep2014,Late Summer,2014,test
+respiration,2013-07-29,29Jul2013,Late Summer,2013,test
+respiration,2016-07-29,29Jul2016,Late Summer,2016,test
+respiration,2010-08-30,30Aug2010,Late Summer,2010,test
+respiration,2015-08-30,30Aug2015,Late Summer,2015,test
+respiration,2016-06-30,30Jun2016,Early Summer,2016,test
+respiration,2014-05-30,30May2014,Clearwater,2014,test
+respiration,2012-08-31,31Aug2012,Late Summer,2012,test
+respiration,2015-05-31,31May2015,Clearwater,2015,test

@@ -1,0 +1,2 @@
+model,response,n_training,n_test,n_predictors,tuned,tuning_grid,parameters_from,n_tuning_combinations,mtry,min.node.size,sample.fraction,num.trees,test_RMSE,test_R2,OOB_prediction_error,OOB_RMSE,OOB_R2
+npp_season_only,EpiNPP_mgC_L,224,97,1,TRUE,efficient,npp_season_only,9,1,3,0.55,500,0.061919533729300834,0.49340948640425064,0.0023920883577067675,0.04890898033803984,0.65546918664472

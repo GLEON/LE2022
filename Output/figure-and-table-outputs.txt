@@ -1,0 +1,9 @@
+Lake Mendota figure and table outputs
+
+Figures/microbial-metabolism-random-forest-models.png
+Figures/microbial-community-seasonal-nmds.png
+Figures/random-forest-temporal-validation.png
+Figures/all-otu-random-forest-models.png
+Output/important-otus-metabolic-classification.csv
+Output/otu-functional-evidence-review.csv
+Output/otu-functional-reference-library.csv

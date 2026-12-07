@@ -1,0 +1,13 @@
+model,response,test_R2,n_test,validation,response_group,model_group
+npp_season_only,EpiNPP_mgC_L,0.49340948640425064,97,Random 70/30,NPP,Season only
+npp_top50,EpiNPP_mgC_L,0.3180733973475941,97,Random 70/30,NPP,Top 50 OTUs
+npp_top50_season,EpiNPP_mgC_L,0.5501789885519184,97,Random 70/30,NPP,Top 50 OTUs + season
+respiration_season_only,EpiResp_mgC_L,0.6896913990851659,98,Random 70/30,Respiration,Season only
+respiration_top50,EpiResp_mgC_L,0.6678416404659127,98,Random 70/30,Respiration,Top 50 OTUs
+respiration_top50_season,EpiResp_mgC_L,0.8390962651454315,98,Random 70/30,Respiration,Top 50 OTUs + season
+npp_season_only,EpiNPP_mgC_L,0.5942111285142938,321,Leave-one-year-out,NPP,Season only
+npp_top50,EpiNPP_mgC_L,0.4756392778638253,321,Leave-one-year-out,NPP,Top 50 OTUs
+npp_top50_season,EpiNPP_mgC_L,0.5765345720333825,321,Leave-one-year-out,NPP,Top 50 OTUs + season
+respiration_season_only,EpiResp_mgC_L,0.7098400698907352,325,Leave-one-year-out,Respiration,Season only
+respiration_top50,EpiResp_mgC_L,0.6485214995267726,325,Leave-one-year-out,Respiration,Top 50 OTUs
+respiration_top50_season,EpiResp_mgC_L,0.8167656802464968,325,Leave-one-year-out,Respiration,Top 50 OTUs + season

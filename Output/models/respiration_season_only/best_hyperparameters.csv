@@ -1,0 +1,2 @@
+mtry,min_node_size,sample_fraction,OOB_RMSE,status
+1,3,0.55,0.011832684020637009,NA
